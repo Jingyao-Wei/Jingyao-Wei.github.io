@@ -22,7 +22,7 @@ The CV is on Google Drive. Right-click it there, choose Manage versions, and upl
 Replace `static/images/photo.jpg` (square images look best).
 
 ## Change colors or fonts
-Edit the variables at the top of `assets/css/main.css`.
+Edit the variables under `:root` in `assets/css/site.css`.
 
 ## Contact details / tagline
 Edit `hugo.toml` (the `[params]` section).

@@ -10,7 +10,7 @@
   <meta property="og:description" content="{{ .Site.Params.description }}">
   <meta property="og:type" content="website">
   {{ $css := resources.Get "css/site.css" }}
-  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}?v=4">
   <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   {{ if .Site.Params.mysite.discovery }}

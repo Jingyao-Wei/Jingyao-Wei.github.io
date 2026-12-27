@@ -16,7 +16,7 @@ Edit `content/_index.md`.
 Edit `data/teaching.yaml` or `data/presentations.yaml`.
 
 ## Update your CV
-Replace `static/files/cv.pdf` with the new file (keep the same name).
+The CV is on Google Drive. Right-click it there, choose Manage versions, and upload the new PDF. The link stays the same.
 
 ## Change your photo
 Replace `static/images/photo.jpg` (square images look best).

@@ -10,7 +10,7 @@ disableKinds = ["taxonomy", "term", "rss"]
   description = "Jingyao Wei is a PhD candidate in Economics at NHH working on development, environmental, and health economics."
   email = "jingyao.wei@nhh.no"
   photo = "/images/photo.jpg"
-  cv = "/files/cv.pdf"
+  cv = "https://drive.google.com/file/d/1ZO6YUrD7tz3VTu0huMMU3tA0A9b-PNIX/view?usp=sharing"
   keywords = "Development Economics, Environmental Economics, Health Economics, Jingyao Wei, NHH"
 
   [params.mysite]
